@@ -3,13 +3,13 @@
 ## Projects
 
 ### 1. Student Course Registration System (Java)
-🔗 https://github.com/your-username/student-course-registration
+🔗 https://github.com/harika-chinnam30/student-course-registration
 
 ### 2. Campus Event Hub (Flutter)
-🔗 https://github.com/your-username/campus-event-hub
+🔗 https://github.com/harika-chinnam30/campus-event-hub
 
 ### 3. Passenger Feedback Analysis (Data Mining)
-🔗 https://github.com/your-username/passenger-feedback
+🔗 https://github.com/harika-chinnam30/passenger-feedback
 
 ### 4. MERN Notes Application
-🔗 https://github.com/your-username/mern-notes-app
+🔗 https://github.com/harika-chinnam30/mern-notes-app
